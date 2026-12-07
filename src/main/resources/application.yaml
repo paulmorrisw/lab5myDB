@@ -4,6 +4,6 @@ spring:
   datasource:
     url: jdbc:mysql://localhost:3306/mymarket?createDatabaseIfNotExist=true
     username: root
-    password: P@ssword
+    password: ${DB_PASSWORD:P@ssword}
   jpa:
     show-sql: true
